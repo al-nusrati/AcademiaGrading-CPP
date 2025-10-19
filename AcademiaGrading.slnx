@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="AcademiaGrading/AcademiaGrading.vcxproj" Id="b4e0f6cd-0c98-45af-949b-90c70a09691d" />
+</Solution>
